@@ -1,0 +1,10 @@
+0.7
+2020.2
+May  7 2023
+15:24:31
+C:/Users/jacki/Downloads/x7segb8.vhd,1760050942,vhdl,,,,x7segb8,,,,,,,,
+C:/lab4/lab4.srcs/sim_1/new/calc_tb.vhd,1760050465,vhdl,,,,calc_tb,,,,,,,,
+C:/lab4/lab4.srcs/sim_1/new/funit_tb.vhd,1760046479,vhdl,,,,funit_tb,,,,,,,,
+C:/lab4/lab4.srcs/sources_1/new/calc_top.vhd,1760051594,vhdl,C:/lab4/lab4.srcs/sim_1/new/calc_tb.vhd,,,calc_top,,,,,,,,
+C:/lab4/lab4.srcs/sources_1/new/funit.vhd,1760046437,vhdl,C:/lab4/lab4.srcs/sim_1/new/funit_tb.vhd,,,funit,,,,,,,,
+C:/lab4/lab4.srcs/sources_1/new/rom8.vhd,1760049213,vhdl,,,,rom8,,,,,,,,
